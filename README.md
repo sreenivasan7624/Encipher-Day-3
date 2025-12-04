@@ -1,5 +1,5 @@
 # Encipher-Day-3
-1.Create a simple webpage that displays an image with a caption using <figure> and <figcaption>.
+1.Create a simple webpage that displays an image with a caption using figure and figcaption.
 
 2.Design a small profile section UI containing a photo, name, and a short bio using formatting tags.
 
