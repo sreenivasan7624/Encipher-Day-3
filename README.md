@@ -13,7 +13,7 @@
 
 7.Create an ordered list of your goals, but set its numbering style to Roman numerals.
 
-8.Create a description list to describe HTML tags used in UI design, such as <div>, <span>, <header>.
+8.Create a description list to describe HTML tags used in UI design, such as div, span, header.
 
 9.Insert an image and set custom width and height using HTML attributes.
 
@@ -25,6 +25,6 @@
 
 13.Build a simple header UI with a logo image and navigation links in a horizontal line.
 
-14.Display an image and write a paragraph below it, formatting 3 words using <b>, <strong>, and <i>.
+14.Display an image and write a paragraph below it, formatting 3 words using b, strong, and i.
 
 15.Create a small gallery UI with three images in a row, each with a title using formatting tags.
